@@ -5,3 +5,6 @@ This project demonstrates repository setup, branching, merging, and deployment u
 ## Feature Update
 
 This section was added in the feature-update branch to demonstrate branching.
+
+### Live Deployment
+https://ostad-batch-09-kz6h.onrender.com
